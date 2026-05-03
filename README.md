@@ -127,6 +127,7 @@ const Faheem = {
 
 📧 **Email:** faheemtech3@gmail.com  
 💼 **GitHub:** [github.com/Faheem078](https://github.com/Faheem078)
+    linkedin:  [www.linkedin.com/in/muhammad-faheem-bin-wajid-b62a11388]
 
 ---
 
